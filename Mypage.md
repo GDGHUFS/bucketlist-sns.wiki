@@ -28,3 +28,26 @@ status code : 200
   }
 }
 ```
+
+## Profile update
+```
+[req] PUT /mypage/update
+header : {
+     authorization: token(string)
+}
+body : {
+     name : (string)
+     birth : (date)
+     death : (date)
+     profile_image : (file) // 나중에 구현
+     profile_detail : (string)
+}
+```
+
+```
+[res] 
+status code : 200
+{ 
+     msg : 'profile update success'
+}
+```
