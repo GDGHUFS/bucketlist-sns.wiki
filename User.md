@@ -55,3 +55,23 @@ status code : 400
         'msg':`Invalid user id`
 }
 ```
+
+## User id 받기
+``` 
+[req] GET /user/getid
+header : {
+     authorization: token(string)
+}
+```
+
+```
+[res]
+status code : 200
+{
+  "user_id" : user_id(int)
+}
+status code : 400
+{
+        'msg':`Invalid user token`
+}
+```
