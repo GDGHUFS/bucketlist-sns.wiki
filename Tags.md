@@ -42,4 +42,7 @@ status code : 200
 }
 
 status code : 400
+{
+        'msg':`Invalid user id`
+}
 ```
