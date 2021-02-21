@@ -37,7 +37,8 @@ header : {
 [res]
 status code : 200
 {
-        msg: following 목록 (String) // ex) 'msg': 'trip,trips' or 'No following tags'(following하는 tag가 없을 시)
+        'msg': 'user following tags', 
+        'tags' : ['trip', 'book'] or 'No following tags'
 }
 
 status code : 400
