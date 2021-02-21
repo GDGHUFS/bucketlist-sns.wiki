@@ -23,6 +23,10 @@ status code : 200
     "profile_detail": "test"
   }
 }
+status code : 400
+{
+        'msg':`Invalid user id`
+}
 ```
 
 ## Profile update(자신의 profile일때만 수정가능)
@@ -45,5 +49,9 @@ body : {
 status code : 200
 { 
      msg : 'profile update success'
+}
+status code : 400
+{
+        'msg':`Invalid user id`
 }
 ```
