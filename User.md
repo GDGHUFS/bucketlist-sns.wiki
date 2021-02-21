@@ -1,7 +1,7 @@
 # User
 > user profile 확인 및 수정
 
-## Profile 정보 받기(모든 user에 대해서)
+## Profile 정보 받기
 ``` 
 [req] GET /user/:user_id (ex : /user/3)
 header : {
