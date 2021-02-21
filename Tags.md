@@ -27,7 +27,7 @@ status code : 400
 
 ## user following list
 ```
-[req] GET /tag/following/list
+[req] GET /tag/following/list/:user_id
 header : {
         authorization: token (String)
 }
